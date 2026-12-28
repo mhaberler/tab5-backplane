@@ -1,0 +1,10 @@
+{
+  "host": "bigm1.local",
+  "user": "mah",
+  "app": "0.75.0",
+  "pid": 5280,
+  "opened": 1798458609,
+  "refreshed": 1798460252,
+  "process_started": 1798450657,
+  "process_exe": "SolidCraft"
+}
